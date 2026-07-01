@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company — Axiovel</title>
+  <meta name="description" content="Axiovel is a Barcelona engineering company advancing high-performance drone technology — and making it broadly available." />
+  <meta name="theme-color" content="#0b1722" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="nav-logo" href="index.html" aria-label="Axiovel home">
+        <img src="assets/img/logo.png" alt="Axiovel" />
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="system.html">System</a>
+        <a href="products.html">Products</a>
+        <a href="company.html" class="active">Company</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-primary btn-sm" href="mailto:contact@axiovel.com?subject=Demo%20request">Request a demo</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO: DRONE DOME ============ -->
+    <section class="page-hero">
+      <canvas id="dome" aria-hidden="true"></canvas>
+      <div class="container page-hero-inner">
+        <p class="eyebrow">Company</p>
+        <h1>Advancing high-performance <span class="accent">drone technology.</span></h1>
+        <p class="lead">
+          Axiovel is an engineering company based in Barcelona. Our mission is to push
+          the frontier of high-performance drone capabilities — and make that
+          technology broadly available.
+        </p>
+      </div>
+      <div class="hero-fade" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ WHAT DRIVES US ============ -->
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow reveal">What drives us</p>
+        <h2 class="reveal">We sweat the details others fly past.</h2>
+        <div class="cards reveal" style="margin-top: 2.4rem;">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Frontier engineering</h3>
+            <p>
+              We design our hardware, firmware and tooling in-house — boards, radios,
+              solvers, ground software. Owning the full stack is what lets us fix the
+              problems others work around.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.4 4 5.5 4 9s-1.5 6.6-4 9c-2.5-2.4-4-5.5-4-9s1.5-6.6 4-9z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Broadly available</h3>
+            <p>
+              Frontier capability shouldn't be locked behind closed doors. We build on
+              open foundations, document our interfaces, and price for working teams —
+              not just headline acts.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Show-grade reliability</h3>
+            <p>
+              Our systems perform live, metres from an audience. That standard — no
+              second takes, no excuses — is the bar we hold every board, firmware
+              build and tool to.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OPEN SOURCE ============ -->
+    <section class="section section-alt" id="open-source">
+      <div class="container narrow">
+        <p class="eyebrow reveal">Open source</p>
+        <h2 class="reveal">We build on open source — and give back.</h2>
+        <p class="lead reveal">
+          Our platform stands on the shoulders of ArduPilot, the Skybrush suite and
+          AM32. Our show tooling stays open source, and improvements flow back
+          upstream — because a healthy ecosystem makes everyone's shows better.
+        </p>
+        <div class="chips reveal">
+          <span class="chip">ArduPilot</span>
+          <span class="chip">Skybrush</span>
+          <span class="chip">AM32</span>
+          <span class="chip">Blender</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BARCELONA ============ -->
+    <section class="section">
+      <div class="container narrow">
+        <p class="eyebrow reveal">Where we are</p>
+        <h2 class="reveal">Engineered in Barcelona.</h2>
+        <p class="lead reveal">
+          We design, build and fly here — from first PCB prototypes to full light show
+          rehearsals. If you're nearby and want to see the system in action, come
+          visit.
+        </p>
+        <div class="cta-row reveal" style="margin-top: 1.8rem;">
+          <a class="btn btn-primary" href="contact.html">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <img class="footer-mark" src="assets/img/logo-mark.png" alt="" width="40" height="40" />
+      <nav class="footer-links" aria-label="Footer">
+        <a href="system.html">System</a>
+        <a href="products.html">Products</a>
+        <a href="company.html">Company</a>
+        <a href="contact.html">Contact</a>
+        <a href="mailto:contact@axiovel.com">contact@axiovel.com</a>
+      </nav>
+      <p class="footer-legal">© 2026 Axiovel, S.L. · Barcelona, Spain</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/company.js"></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Axiovel — Indoor Drone Light Show Systems</title>
+  <meta name="description" content="Axiovel builds complete systems for indoor drone light shows: UWB-positioned show drones, ground control and design tooling. Engineered in Barcelona." />
+  <meta name="theme-color" content="#0b1722" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="nav-logo" href="index.html" aria-label="Axiovel home">
+        <img src="assets/img/logo.png" alt="Axiovel" />
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="system.html">System</a>
+        <a href="products.html">Products</a>
+        <a href="company.html">Company</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-primary btn-sm" href="mailto:contact@axiovel.com?subject=Demo%20request">Request a demo</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <canvas id="swarm" aria-hidden="true"></canvas>
+      <div class="container hero-inner">
+        <p class="eyebrow">Barcelona · Indoor drone show systems</p>
+        <h1>Indoor drone light shows,<br />
+          <span class="accent">without limits.</span></h1>
+        <p class="lead">
+          Axiovel builds the complete platform for indoor drone shows — precise UWB&nbsp;3D
+          positioning, show-grade reliability, and the tooling to take a performance
+          from concept to flight.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:contact@axiovel.com?subject=Demo%20request">Request a demo</a>
+          <a class="btn btn-ghost" href="system.html">Explore the system</a>
+        </div>
+      </div>
+      <div class="hero-fade" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ WHY ============ -->
+    <section class="section" id="why">
+      <div class="container">
+        <div class="cards reveal">
+          <article class="card linked">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+            </div>
+            <h3>True 3D positioning</h3>
+            <p>
+              Our UWB solver computes full three-dimensional position — no floor-facing
+              rangefinders. Fly stacked formations, over props and set pieces, on any
+              stage geometry.
+            </p>
+            <a class="learn" href="system.html">How positioning works <span class="arrow">→</span></a>
+          </article>
+          <article class="card linked">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Engineered for reliability</h3>
+            <p>
+              Audiences sit metres away — precision and predictability are non-negotiable.
+              The system is designed with redundant ranging channels, continuous fleet
+              monitoring and defined failsafe behaviour.
+            </p>
+            <a class="learn" href="system.html#hard-parts">Built for the hard parts <span class="arrow">→</span></a>
+          </article>
+          <article class="card linked">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13 5l-2 14" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Open at the core</h3>
+            <p>
+              Built on proven open-source foundations — ArduPilot and the Skybrush
+              ecosystem — extended with our own positioning firmware and show tooling.
+              No black boxes, no lock-in.
+            </p>
+            <a class="learn" href="company.html#open-source">Our open-source stance <span class="arrow">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PLATFORM TEASER ============ -->
+    <section class="section section-alt">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">The system</p>
+          <h2>One platform, from choreography to touchdown.</h2>
+          <p class="lead">
+            Four parts engineered to work as one: show drones, a UWB positioning
+            network, ground control and a Blender-based design studio. See how a
+            show comes together — and play with the positioning system yourself.
+          </p>
+          <div class="cta-row" style="margin-top: 1.8rem;">
+            <a class="btn btn-ghost" href="system.html">Explore the system <span class="arrow">→</span></a>
+          </div>
+        </div>
+        <ul class="mini-list reveal">
+          <li><span class="num">01</span><span><strong>Show drones</strong> — compact PCB-frame drones running ArduPilot</span></li>
+          <li><span class="num">02</span><span><strong>Positioning network</strong> — UWB anchors, precise 3D fixes indoors</span></li>
+          <li><span class="num">03</span><span><strong>Ground control</strong> — one operator, full fleet oversight</span></li>
+          <li><span class="num">04</span><span><strong>Motion Canvas</strong> — design shows in Blender, export to flight</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTS TEASER ============ -->
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow reveal">Products</p>
+        <h2 class="reveal">Built in-house, from PCB to flight path.</h2>
+        <div class="cards reveal" style="margin-top: 2.4rem;">
+          <article class="card linked">
+            <span class="badge">Flagship</span>
+            <h3 style="margin-top: 0.9rem;">Indoor Light Show System</h3>
+            <p>The complete platform for show operators, venues and event producers — delivered with training and support.</p>
+            <a class="learn" href="products.html#show-system">Learn more <span class="arrow">→</span></a>
+          </article>
+          <article class="card linked">
+            <span class="badge badge-soft">Dev kit</span>
+            <h3 style="margin-top: 0.9rem;">Mini UWB Drone</h3>
+            <p>Our compact PCB drone as a development platform for research groups, education and swarm developers.</p>
+            <a class="learn" href="products.html#dev-kit">Learn more <span class="arrow">→</span></a>
+          </article>
+          <article class="card linked">
+            <span class="badge badge-soft">In development</span>
+            <h3 style="margin-top: 0.9rem;">In the lab</h3>
+            <p>High-performance flight electronics for demanding airframes — next-generation ESC and FC stacks.</p>
+            <a class="learn" href="products.html#lab">Learn more <span class="arrow">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <h2>See it fly.</h2>
+          <p class="lead">
+            Whether you operate drone shows, run a venue, or build on swarm
+            technology — we'd like to hear from you.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="mailto:contact@axiovel.com?subject=Demo%20request">Request a demo</a>
+            <a class="btn btn-ghost" href="contact.html">Contact us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <img class="footer-mark" src="assets/img/logo-mark.png" alt="" width="40" height="40" />
+      <nav class="footer-links" aria-label="Footer">
+        <a href="system.html">System</a>
+        <a href="products.html">Products</a>
+        <a href="company.html">Company</a>
+        <a href="contact.html">Contact</a>
+        <a href="mailto:contact@axiovel.com">contact@axiovel.com</a>
+      </nav>
+      <p class="footer-legal">© 2026 Axiovel, S.L. · Barcelona, Spain</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — Axiovel</title>
+  <meta name="description" content="Axiovel products: the Indoor Light Show System for show operators, the Mini UWB Drone dev kit for research and education, and what's brewing in the lab." />
+  <meta name="theme-color" content="#0b1722" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="nav-logo" href="index.html" aria-label="Axiovel home">
+        <img src="assets/img/logo.png" alt="Axiovel" />
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="system.html">System</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="company.html">Company</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-primary btn-sm" href="mailto:contact@axiovel.com?subject=Demo%20request">Request a demo</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO: LIVING PCB ============ -->
+    <section class="page-hero">
+      <canvas id="pcb" aria-hidden="true"></canvas>
+      <div class="container page-hero-inner">
+        <p class="eyebrow">Products</p>
+        <h1>Built in-house,<br />
+          from <span class="accent">PCB to flight path.</span></h1>
+        <p class="lead">
+          We design our own boards, write our own firmware and build our own tooling —
+          so when something needs to be better, we can make it better.
+        </p>
+      </div>
+      <div class="hero-fade" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ PRODUCT ROWS ============ -->
+    <section class="section">
+      <div class="container">
+
+        <div class="product-rows">
+
+          <article class="product-row featured reveal" id="show-system">
+            <div>
+              <span class="badge">Working with early partners</span>
+              <h2>Indoor Light Show System</h2>
+              <p>
+                The complete indoor show platform, delivered as one product: drones,
+                positioning network, operator software and show design tooling — with
+                training and support from the team that built it. For show operators,
+                venues and event producers.
+              </p>
+              <div class="cta-row">
+                <a class="btn btn-primary" href="mailto:contact@axiovel.com?subject=Indoor%20Light%20Show%20System%20%E2%80%94%20demo%20request">Request a demo</a>
+                <a class="btn btn-ghost" href="system.html">How it works <span class="arrow">→</span></a>
+              </div>
+            </div>
+            <ul class="specs">
+              <li><strong>Fleet of UWB show drones</strong> — compact, light, audience-close</li>
+              <li><strong>Anchor positioning network</strong> — precise 3D fixes, no GPS needed</li>
+              <li><strong>Ground control station</strong> — fleet oversight for a single operator</li>
+              <li><strong>Motion Canvas</strong> — show design in Blender, export to flight</li>
+              <li><strong>Site planning</strong> — anchor geometry guidance per venue</li>
+              <li><strong>Training &amp; support</strong> — directly from our engineers</li>
+            </ul>
+          </article>
+
+          <article class="product-row reveal" id="dev-kit">
+            <div>
+              <span class="badge badge-soft">Limited early batches</span>
+              <h2>Mini UWB Drone — Dev Kit</h2>
+              <p>
+                The same compact PCB drone that flies our shows, as an open development
+                platform. Fly indoors with UWB positioning out of the box, then make it
+                yours — every interface is documented and hackable. For research groups,
+                education and swarm developers.
+              </p>
+              <div class="cta-row">
+                <a class="btn btn-primary" href="mailto:contact@axiovel.com?subject=Mini%20UWB%20Drone%20Dev%20Kit%20%E2%80%94%20early%20access">Request early access</a>
+              </div>
+            </div>
+            <ul class="specs">
+              <li><strong>STM32H7 flight controller</strong> — running ArduPilot</li>
+              <li><strong>ESP32-S3 co-processor</strong> — running our <strong>rtls-link</strong> firmware</li>
+              <li><strong>Onboard UWB ranging radio</strong> — 3D positioning indoors</li>
+              <li><strong>25 × 25 mm mounting pattern</strong> — standard accessories fit</li>
+              <li><strong>MAVLink over Wi-Fi</strong> — telemetry and control, no extra gear</li>
+              <li><strong>PCB-frame design</strong> — the airframe is the board</li>
+            </ul>
+          </article>
+
+          <article class="product-row reveal" id="lab">
+            <div>
+              <span class="badge badge-soft">In development</span>
+              <h2>In the lab</h2>
+              <p>
+                We're prototyping the next generation of high-performance flight
+                electronics for demanding airframes — including a new approach to ESC
+                design and a matching flight controller stack. Pilots have lived with
+                fragile ESCs for too long; we think reliability is an engineering
+                problem, not a fact of life.
+              </p>
+              <div class="cta-row">
+                <a class="btn btn-ghost" href="mailto:contact@axiovel.com?subject=Product%20updates">Get updates</a>
+              </div>
+            </div>
+            <ul class="specs">
+              <li><strong>High-performance ESC</strong> — engineered for reliability first</li>
+              <li><strong>Flight controller stack</strong> — designed to pair with it</li>
+              <li><strong>Open firmware roots</strong> — built on what we learn from AM32</li>
+            </ul>
+          </article>
+
+        </div>
+
+        <p class="fineprint reveal">
+          Products are currently offered to companies, venues and research institutions.
+          Get in touch and we'll find the right configuration for you.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <h2>Not sure where to start?</h2>
+          <p class="lead">Tell us what you're building or performing, and we'll point you to the right product.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="contact.html">Contact us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <img class="footer-mark" src="assets/img/logo-mark.png" alt="" width="40" height="40" />
+      <nav class="footer-links" aria-label="Footer">
+        <a href="system.html">System</a>
+        <a href="products.html">Products</a>
+        <a href="company.html">Company</a>
+        <a href="contact.html">Contact</a>
+        <a href="mailto:contact@axiovel.com">contact@axiovel.com</a>
+      </nav>
+      <p class="footer-legal">© 2026 Axiovel, S.L. · Barcelona, Spain</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/products.js"></script>
+</body>
+</html>

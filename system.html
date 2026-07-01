@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The System — Axiovel Indoor Drone Light Shows</title>
+  <meta name="description" content="The Axiovel indoor show platform: UWB-positioned show drones, anchor network, ground control and Motion Canvas show design — engineered as one system." />
+  <meta name="theme-color" content="#0b1722" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="nav-logo" href="index.html" aria-label="Axiovel home">
+        <img src="assets/img/logo.png" alt="Axiovel" />
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="system.html" class="active">System</a>
+        <a href="products.html">Products</a>
+        <a href="company.html">Company</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-primary btn-sm" href="mailto:contact@axiovel.com?subject=Demo%20request">Request a demo</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO: UWB PLAYGROUND ============ -->
+    <section class="page-hero">
+      <canvas id="rtls" aria-hidden="true"></canvas>
+      <div class="container page-hero-inner">
+        <p class="eyebrow">The system</p>
+        <h1>Position is <span class="accent">everything.</span></h1>
+        <p class="lead">
+          Indoors, there is no GPS. Our UWB anchors range to every drone many times a
+          second, and our solver turns those measurements into a precise 3D fix —
+          the foundation the whole show stands on.
+        </p>
+        <span class="hero-hint pointer-only"><span class="dot"></span>Live — move your cursor over the venue and the anchors will track it.</span>
+      </div>
+      <div class="hero-fade" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ FOUR COMPONENTS ============ -->
+    <section class="section" id="components">
+      <div class="container">
+        <p class="eyebrow reveal">The platform</p>
+        <h2 class="reveal">Everything an indoor show needs,<br />
+          designed as one platform.</h2>
+        <div class="system-grid">
+          <article class="panel reveal">
+            <span class="panel-num">01</span>
+            <h3>Show drones</h3>
+            <p>
+              Compact PCB-frame drones built around an STM32H7 flight controller running
+              ArduPilot, with an onboard UWB radio and a dedicated co-processor running
+              <em>rtls-link</em>, our real-time positioning firmware.
+            </p>
+          </article>
+          <article class="panel reveal">
+            <span class="panel-num">02</span>
+            <h3>Positioning network</h3>
+            <p>
+              UWB anchors placed around the venue give every drone a precise 3D fix —
+              indoors, where GPS can't go. Site-planning guidance helps you achieve
+              strong anchor geometry in any space.
+            </p>
+          </article>
+          <article class="panel reveal">
+            <span class="panel-num">03</span>
+            <h3>Ground control</h3>
+            <p>
+              An operator station built on the Skybrush ecosystem: fleet status,
+              pre-flight checks, show execution and safety controls — one screen,
+              one operator.
+            </p>
+          </article>
+          <article class="panel reveal">
+            <span class="panel-num">04</span>
+            <h3>Motion Canvas</h3>
+            <p>
+              Design performances in Blender with our show-design extension:
+              choreography, lighting and timing — validated against fleet limits and
+              exported directly to flight.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section section-alt" id="how">
+      <div class="container">
+        <p class="eyebrow reveal">How it works</p>
+        <h2 class="reveal">From concept to flight in three steps.</h2>
+        <ol class="steps">
+          <li class="reveal">
+            <span class="step-num">1</span>
+            <h3>Design</h3>
+            <p>Choreograph the performance in Motion Canvas, our Blender extension — formations, transitions, colours and timing.</p>
+          </li>
+          <li class="reveal">
+            <span class="step-num">2</span>
+            <h3>Plan</h3>
+            <p>Map the venue and place UWB anchors with geometry guidance, so the fleet flies with a strong, reliable position fix.</p>
+          </li>
+          <li class="reveal">
+            <span class="step-num">3</span>
+            <h3>Fly</h3>
+            <p>Run pre-flight checks and execute the show from the ground station, with live fleet monitoring and failsafes armed.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ THE HARD PARTS ============ -->
+    <section class="section" id="hard-parts">
+      <div class="container">
+        <p class="eyebrow reveal">Engineering</p>
+        <h2 class="reveal">Built for the hard parts.</h2>
+        <p class="lead reveal">
+          Indoor shows are unforgiving: the audience is close, the airspace is tight,
+          and there is nowhere to hide an error. These are the problems we obsess over.
+        </p>
+        <div class="cards reveal" style="margin-top: 2.4rem;">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21V9M12 9l-5 4M12 9l5 4M4 4h16" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>The vertical axis</h3>
+            <p>
+              Most indoor show drones range to the floor — so they can't stack, and the
+              stage must be flat. We solve the full 3D position from the anchor network
+              itself, so formations can layer and terrain can vary.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 12a5 5 0 0 1 10 0M4 12a8 8 0 0 1 16 0M10 12a2 2 0 1 1 4 0v7h-4v-7z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Radio redundancy</h3>
+            <p>
+              The positioning link is the show's lifeline, so we design it redundant:
+              multiple ranging channels with automatic failover when interference
+              degrades a channel mid-performance.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M3 9h18M9 21V9" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+            </div>
+            <h3>Anchor geometry</h3>
+            <p>
+              Where anchors stand determines how well the solver sees. Our site-planning
+              guidance evaluates venue geometry before anyone flies, so every space gets
+              a configuration that holds up under show conditions.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <h2>See the system in person.</h2>
+          <p class="lead">We're working with early partners. Tell us about your venue and your shows.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="mailto:contact@axiovel.com?subject=Indoor%20Light%20Show%20System%20%E2%80%94%20demo%20request">Request a demo</a>
+            <a class="btn btn-ghost" href="products.html#show-system">What's in the box <span class="arrow">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <img class="footer-mark" src="assets/img/logo-mark.png" alt="" width="40" height="40" />
+      <nav class="footer-links" aria-label="Footer">
+        <a href="system.html">System</a>
+        <a href="products.html">Products</a>
+        <a href="company.html">Company</a>
+        <a href="contact.html">Contact</a>
+        <a href="mailto:contact@axiovel.com">contact@axiovel.com</a>
+      </nav>
+      <p class="footer-legal">© 2026 Axiovel, S.L. · Barcelona, Spain</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/system.js"></script>
+</body>
+</html>
