@@ -11,7 +11,9 @@ products.html           Products — animated PCB hero (traces + signal pulses)
 company.html            Company — rotating 3D drone-dome hero
 contact.html            Contact — pulse-ring mark, contact paths
 
-assets/css/style.css    All styling (brand: slate #244C5A, orange #FF4814, navy base)
+assets/css/style.css    All styling (V2 "Light Stage": light base #F6F8FA, white header,
+                        dark rounded .stage hero panels hosting the canvas animations;
+                        brand: slate #244C5A, orange #FF4814)
 assets/js/common.js     Shared: nav, mobile menu, reveal-on-scroll, canvas helper
 assets/js/home.js       Swarm formations (canvas)
 assets/js/system.js     UWB playground (canvas) — cursor becomes the tracked target
@@ -48,8 +50,12 @@ directory, no build command needed.
       sets no cookies and loads no third-party resources, which keeps this minimal.
 - [ ] **Photos/video**: when prototype-2 drones are show-ready, add real show footage —
       nothing sells a light show like one.
-- [ ] **Product claims**: copy deliberately avoids unvalidated numbers (no accuracy
-      figures, no fleet-size promises). Add them as they're validated.
+- [ ] **Product claims**: the home stats band shows headline figures, each marked
+      with `<!-- TODO(marc): confirm figure -->` in `index.html` — confirm every
+      number before launch.
+- [ ] **Media placeholders**: home ("See it fly"), products (per-row photos) and
+      company ("How we build") reserve layout with `.media-frame` placeholders —
+      swap in real photos/video when available.
 
 ## Notes on the assets
 

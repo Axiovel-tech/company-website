@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Products — Axiovel</title>
   <meta name="description" content="Axiovel products: the Indoor Light Show System for show operators, the Mini UWB Drone dev kit for research and education, and what's brewing in the lab." />
-  <meta name="theme-color" content="#0b1722" />
+  <meta name="theme-color" content="#f6f8fa" />
   <link rel="icon" type="image/png" href="assets/img/favicon.png" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
@@ -32,7 +32,7 @@
   <main>
 
     <!-- ============ HERO: LIVING PCB ============ -->
-    <section class="page-hero">
+    <section class="page-hero stage">
       <canvas id="pcb" aria-hidden="true"></canvas>
       <div class="container page-hero-inner">
         <p class="eyebrow">Products</p>
@@ -43,7 +43,6 @@
           so when something needs to be better, we can make it better.
         </p>
       </div>
-      <div class="hero-fade" aria-hidden="true"></div>
     </section>
 
     <!-- ============ PRODUCT ROWS ============ -->
@@ -67,19 +66,25 @@
                 <a class="btn btn-ghost" href="system.html">How it works <span class="arrow">→</span></a>
               </div>
             </div>
-            <ul class="specs">
-              <li><strong>Fleet of UWB show drones</strong> — compact, light, audience-close</li>
-              <li><strong>Anchor positioning network</strong> — precise 3D fixes, no GPS needed</li>
-              <li><strong>Ground control station</strong> — fleet oversight for a single operator</li>
-              <li><strong>Motion Canvas</strong> — show design in Blender, export to flight</li>
-              <li><strong>Site planning</strong> — anchor geometry guidance per venue</li>
-              <li><strong>Training &amp; support</strong> — directly from our engineers</li>
-            </ul>
+            <div>
+              <figure class="media-frame">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3.2L9 5.8h6L16.8 8H20a1 1 0 0 1 1 1v9.5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="13.5" r="3.4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+                <figcaption>Macro hardware photos — coming soon</figcaption>
+              </figure>
+              <ul class="specs">
+                <li><strong>Fleet of UWB show drones</strong> — compact, light, audience-close</li>
+                <li><strong>Anchor positioning network</strong> — precise 3D fixes, no GPS needed</li>
+                <li><strong>Ground control station</strong> — fleet oversight for a single operator</li>
+                <li><strong>Motion Canvas</strong> — show design in Blender, export to flight</li>
+                <li><strong>Site planning</strong> — anchor geometry guidance per venue</li>
+                <li><strong>Training &amp; support</strong> — directly from our engineers</li>
+              </ul>
+            </div>
           </article>
 
-          <article class="product-row reveal" id="dev-kit">
+          <article class="product-row tint-teal reveal" id="dev-kit">
             <div>
-              <span class="badge badge-soft">Limited early batches</span>
+              <span class="badge badge-teal">Limited early batches</span>
               <h2>Mini UWB Drone — Dev Kit</h2>
               <p>
                 The same compact PCB drone that flies our shows, as an open development
@@ -91,19 +96,25 @@
                 <a class="btn btn-primary" href="mailto:contact@axiovel.com?subject=Mini%20UWB%20Drone%20Dev%20Kit%20%E2%80%94%20early%20access">Request early access</a>
               </div>
             </div>
-            <ul class="specs">
-              <li><strong>STM32H7 flight controller</strong> — running ArduPilot</li>
-              <li><strong>ESP32-S3 co-processor</strong> — running our <strong>rtls-link</strong> firmware</li>
-              <li><strong>Onboard UWB ranging radio</strong> — 3D positioning indoors</li>
-              <li><strong>25 × 25 mm mounting pattern</strong> — standard accessories fit</li>
-              <li><strong>MAVLink over Wi-Fi</strong> — telemetry and control, no extra gear</li>
-              <li><strong>PCB-frame design</strong> — the airframe is the board</li>
-            </ul>
+            <div>
+              <figure class="media-frame">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3.2L9 5.8h6L16.8 8H20a1 1 0 0 1 1 1v9.5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="13.5" r="3.4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+                <figcaption>Macro hardware photos — coming soon</figcaption>
+              </figure>
+              <ul class="specs">
+                <li><strong>STM32H7 flight controller</strong> — running ArduPilot</li>
+                <li><strong>ESP32-S3 co-processor</strong> — running our <strong>rtls-link</strong> firmware</li>
+                <li><strong>Onboard UWB ranging radio</strong> — 3D positioning indoors</li>
+                <li><strong>25 × 25 mm mounting pattern</strong> — standard accessories fit</li>
+                <li><strong>MAVLink over Wi-Fi</strong> — telemetry and control, no extra gear</li>
+                <li><strong>PCB-frame design</strong> — the airframe is the board</li>
+              </ul>
+            </div>
           </article>
 
-          <article class="product-row reveal" id="lab">
+          <article class="product-row tint-slate reveal" id="lab">
             <div>
-              <span class="badge badge-soft">In development</span>
+              <span class="badge badge-slate">In development</span>
               <h2>In the lab</h2>
               <p>
                 We're prototyping the next generation of high-performance flight
@@ -116,11 +127,17 @@
                 <a class="btn btn-ghost" href="mailto:contact@axiovel.com?subject=Product%20updates">Get updates</a>
               </div>
             </div>
-            <ul class="specs">
-              <li><strong>High-performance ESC</strong> — engineered for reliability first</li>
-              <li><strong>Flight controller stack</strong> — designed to pair with it</li>
-              <li><strong>Open firmware roots</strong> — built on what we learn from AM32</li>
-            </ul>
+            <div>
+              <figure class="media-frame">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3.2L9 5.8h6L16.8 8H20a1 1 0 0 1 1 1v9.5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="13.5" r="3.4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+                <figcaption>Macro hardware photos — coming soon</figcaption>
+              </figure>
+              <ul class="specs">
+                <li><strong>High-performance ESC</strong> — engineered for reliability first</li>
+                <li><strong>Flight controller stack</strong> — designed to pair with it</li>
+                <li><strong>Open firmware roots</strong> — built on what we learn from AM32</li>
+              </ul>
+            </div>
           </article>
 
         </div>
@@ -140,7 +157,9 @@
           <h2>Not sure where to start?</h2>
           <p class="lead">Tell us what you're building or performing, and we'll point you to the right product.</p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="contact.html">Contact us</a>
+            <a class="btn btn-primary" href="mailto:contact@axiovel.com?subject=Demo%20request">Request a demo</a>
+            <a class="btn btn-ghost" href="mailto:contact@axiovel.com?subject=Quote%20request">Request a quote</a>
+            <a class="btn btn-ghost" href="contact.html">Contact us</a>
           </div>
         </div>
       </div>
