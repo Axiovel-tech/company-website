@@ -14,7 +14,7 @@
   <header class="nav">
     <div class="container nav-inner">
       <a class="nav-logo" href="index.html" aria-label="Axiovel home">
-        <img src="assets/img/logo.png" alt="Axiovel" />
+        <img src="assets/img/logo-negative.png" alt="Axiovel" />
       </a>
       <nav class="nav-links" id="nav-links" aria-label="Main navigation">
         <a href="system.html">System</a>
@@ -52,7 +52,7 @@
 
         <div class="product-rows">
 
-          <article class="product-row featured reveal" id="show-system">
+          <article class="product-row featured tone-orange reveal" id="show-system">
             <div>
               <span class="badge">Working with early partners</span>
               <h2>Indoor Light Show System</h2>
@@ -67,19 +67,25 @@
                 <a class="btn btn-ghost" href="system.html">How it works <span class="arrow">→</span></a>
               </div>
             </div>
-            <ul class="specs">
-              <li><strong>Fleet of UWB show drones</strong> — compact, light, audience-close</li>
-              <li><strong>Anchor positioning network</strong> — precise 3D fixes, no GPS needed</li>
-              <li><strong>Ground control station</strong> — fleet oversight for a single operator</li>
-              <li><strong>Motion Canvas</strong> — show design in Blender, export to flight</li>
-              <li><strong>Site planning</strong> — anchor geometry guidance per venue</li>
-              <li><strong>Training &amp; support</strong> — directly from our engineers</li>
-            </ul>
+            <div>
+              <div class="media-frame" role="img" aria-label="Photo placeholder: show system in flight">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+                <span class="media-caption">Show &amp; hardware photos — coming soon</span>
+              </div>
+              <ul class="specs">
+                <li><strong>Fleet of UWB show drones</strong> — compact, light, audience-close</li>
+                <li><strong>Anchor positioning network</strong> — precise 3D fixes, no GPS needed</li>
+                <li><strong>Ground control station</strong> — fleet oversight for a single operator</li>
+                <li><strong>Motion Canvas</strong> — show design in Blender, export to flight</li>
+                <li><strong>Site planning</strong> — anchor geometry guidance per venue</li>
+                <li><strong>Training &amp; support</strong> — directly from our engineers</li>
+              </ul>
+            </div>
           </article>
 
-          <article class="product-row reveal" id="dev-kit">
+          <article class="product-row tone-teal reveal" id="dev-kit">
             <div>
-              <span class="badge badge-soft">Limited early batches</span>
+              <span class="badge badge-teal">Limited early batches</span>
               <h2>Mini UWB Drone — Dev Kit</h2>
               <p>
                 The same compact PCB drone that flies our shows, as an open development
@@ -91,17 +97,23 @@
                 <a class="btn btn-primary" href="mailto:contact@axiovel.com?subject=Mini%20UWB%20Drone%20Dev%20Kit%20%E2%80%94%20early%20access">Request early access</a>
               </div>
             </div>
-            <ul class="specs">
-              <li><strong>STM32H7 flight controller</strong> — running ArduPilot</li>
-              <li><strong>ESP32-S3 co-processor</strong> — running our <strong>rtls-link</strong> firmware</li>
-              <li><strong>Onboard UWB ranging radio</strong> — 3D positioning indoors</li>
-              <li><strong>25 × 25 mm mounting pattern</strong> — standard accessories fit</li>
-              <li><strong>MAVLink over Wi-Fi</strong> — telemetry and control, no extra gear</li>
-              <li><strong>PCB-frame design</strong> — the airframe is the board</li>
-            </ul>
+            <div>
+              <div class="media-frame" role="img" aria-label="Photo placeholder: macro hardware photos">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+                <span class="media-caption">Macro hardware photos — coming soon</span>
+              </div>
+              <ul class="specs">
+                <li><strong>STM32H7 flight controller</strong> — running ArduPilot</li>
+                <li><strong>ESP32-S3 co-processor</strong> — running our <strong>rtls-link</strong> firmware</li>
+                <li><strong>Onboard UWB ranging radio</strong> — 3D positioning indoors</li>
+                <li><strong>25 × 25 mm mounting pattern</strong> — standard accessories fit</li>
+                <li><strong>MAVLink over Wi-Fi</strong> — telemetry and control, no extra gear</li>
+                <li><strong>PCB-frame design</strong> — the airframe is the board</li>
+              </ul>
+            </div>
           </article>
 
-          <article class="product-row reveal" id="lab">
+          <article class="product-row tone-neutral reveal" id="lab">
             <div>
               <span class="badge badge-soft">In development</span>
               <h2>In the lab</h2>
@@ -116,11 +128,17 @@
                 <a class="btn btn-ghost" href="mailto:contact@axiovel.com?subject=Product%20updates">Get updates</a>
               </div>
             </div>
-            <ul class="specs">
-              <li><strong>High-performance ESC</strong> — engineered for reliability first</li>
-              <li><strong>Flight controller stack</strong> — designed to pair with it</li>
-              <li><strong>Open firmware roots</strong> — built on what we learn from AM32</li>
-            </ul>
+            <div>
+              <div class="media-frame" role="img" aria-label="Photo placeholder: lab prototypes">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+                <span class="media-caption">Prototype bench photos — coming soon</span>
+              </div>
+              <ul class="specs">
+                <li><strong>High-performance ESC</strong> — engineered for reliability first</li>
+                <li><strong>Flight controller stack</strong> — designed to pair with it</li>
+                <li><strong>Open firmware roots</strong> — built on what we learn from AM32</li>
+              </ul>
+            </div>
           </article>
 
         </div>
@@ -140,7 +158,9 @@
           <h2>Not sure where to start?</h2>
           <p class="lead">Tell us what you're building or performing, and we'll point you to the right product.</p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="contact.html">Contact us</a>
+            <a class="btn btn-primary" href="mailto:contact@axiovel.com?subject=Demo%20request">Request a demo</a>
+            <a class="btn btn-ghost" href="mailto:contact@axiovel.com?subject=Quote%20request">Request a quote</a>
+            <a class="btn btn-ghost" href="contact.html">Contact us</a>
           </div>
         </div>
       </div>
@@ -150,7 +170,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <img class="footer-mark" src="assets/img/logo-mark.png" alt="" width="40" height="40" />
+      <img class="footer-mark" src="assets/img/logo-mark-negative.png" alt="" width="40" height="40" />
       <nav class="footer-links" aria-label="Footer">
         <a href="system.html">System</a>
         <a href="products.html">Products</a>
