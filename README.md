@@ -26,7 +26,7 @@ instead), and dim themselves on narrow screens where they sit behind text.
 ## Preview locally
 
 ```bash
-cd /home/singu-dev/dev/web
+cd "$(git rev-parse --show-toplevel)"
 python3 -m http.server 8080
 # open http://localhost:8080
 ```
@@ -53,8 +53,8 @@ directory, no build command needed.
 
 ## Notes on the assets
 
-`assets/img/logo.png` and `logo-mark.png` were generated from
-`~/dev/enterprise/website/media/logos/Logo.png`: white background removed by edge
+`assets/img/logo.png` and `logo-mark.png` were generated from the company brand
+logo master (`Logo.png`, stored outside this repository): white background removed by edge
 flood-fill **plus** removal of the enclosed white counters inside the A and O
 (classified by surrounding hue, so the white "V" inside the slate square is kept).
 Regenerate from the original if the brand assets change.
